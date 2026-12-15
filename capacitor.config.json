@@ -1,0 +1,7 @@
+{
+  "appId": "cr.inventarios.wm",
+  "appName": "Inventarios WM",
+  "webDir": "www",
+  "plugins": { "CapacitorHttp": { "enabled": true } },
+  "android": { "adjustMarginsForEdgeToEdge": "auto" }
+}
